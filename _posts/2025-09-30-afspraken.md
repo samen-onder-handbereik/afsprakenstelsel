@@ -16,7 +16,7 @@ Realisatie afspraken
 1. Niet alle beschreven functionaliteiten en technische voorzieningen kunnen tegelijk gerealiseerd worden. De realisatie zal in fasen worden uitgevoerd waarbij steeds naar een vastgesteld en afgesproken plateau wordt gewerkt. 
 
 ### Plateau 1 afspraken
-Plateau 1 speelt zich af in 2026.
+Plateau 1 speelt zich af in 2026. Dit leidt nog niet tot een productionele situatie, maar tot beproevingen.
 
 _Algemeen_
 1. Binnen plateau 1 wordt de aandacht eerst gericht op uitwisseling van informatie tussen organisaties, in opvolgende plateaus volgt het informatie verstrekken aan de burger en aan individuele professionals, wel wordt hier in plateau 1 al rekening mee gehouden (in voorbereiding op).
@@ -38,6 +38,17 @@ _Gebeurtenissen_
 4. We gaan in plateau 1 uit van één centrale Event Provenance Store en Event Hub (ketenindex). Voor latere scopes onderzoeken we of er nut en noodzaak is om in het stelsel meerdere event stores op te nemen.
 5. Binnen dit plateau realiseren we via filtering, dat waar dat wenselijk is, gebeurtenissen niet meer bevraagd kunnen worden.
 
+### Plateau 2 afspraken
+Plateau 2 speelt zich af in 2027 en is vooral gericht op verbetering van toegang en de toevoeging van Privacy Enhancing Technologies (PET)
+
+_Toegang_
+1. Zowel FSC als FTV worden toegepast of internationale equivalenten (mTLS + EAM) als FSC en FTV niet voldoende productierijp of volwassen zijn dan wel de adoptie niet op gang komt
+2. FSC en FTV worden toegepast zoals beschreven in het onderdeel Techniek, hoofdstuk "Toepassing FSC en FTV".
+
+_Privacy Enhancing Technologies_
+1. Privacy Enhancing Technologies (PET) worden toegepast om invulling te geven aan privacy vereisten en privacy by design
+2. Er wordt een zogenoemde Blinde pseudoniemendienst toegepast zoals beschreven in onderdeel Techniek, hoofdstuk "Privacy Enhancing Technologies".
+3. PET wordt toegepast zoals beschreven in onderdeel Techniek, hoofdstuk "Privacy Enhancing Technologies".
 
 Burgerportaal afspraken
 -------------
